@@ -161,22 +161,6 @@
       "license": "MIT"
     },
     {
-      "id": "venice-mini-drama-studio",
-      "name": "Mini-Drama Studio",
-      "repo": "https://github.com/AI-Captains-Academy/venice-mini-drama-studio",
-      "group": "ai-captains",
-      "made_by": null,
-      "upstream": null,
-      "job": "video",
-      "does": "Makes short vertical drama episodes with steady characters: storyboards, video, and sound.",
-      "for": "Anyone making a short AI video series",
-      "audiences": ["owner", "agency", "builder"],
-      "setup": "hard",
-      "needs": ["Claude Code", "Node.js 20 or newer", "ffmpeg and ffprobe", "A Venice API key; each image, video, and sound uses Venice credits"],
-      "quick_start": ["`cp .env.example .env`", "Put your Venice API key in .env, as VENICE_API_KEY", "`npm install`", "`npm run build`", "Say: Set up this rig for first use, then create a new mini-drama series"],
-      "license": "MIT"
-    },
-    {
       "id": "agentic-video-os",
       "name": "Agentic Video OS",
       "repo": "https://github.com/AI-Captains-Academy/agentic-video-os",
