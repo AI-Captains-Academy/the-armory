@@ -39,6 +39,7 @@ Already know what you want? Pick from the tables below, or say "set up" and the 
 | [AI Solopreneur Knowledge Base Builder](https://github.com/AI-Captains-Academy/ai-solopreneur-kb-builder) | Guided prompts that interview you and build a knowledge base about your business. | Solopreneurs | Easy |
 | [Thesis Writer](https://github.com/AI-Captains-Academy/thesis-writer-rig) | A team of AI helpers that researches, drafts, and checks a thesis, then finds journals. | Anyone writing a thesis | Medium |
 | [Mini-Drama Studio](https://github.com/AI-Captains-Academy/venice-mini-drama-studio) | Makes short vertical drama episodes with steady characters: storyboards, video, and sound. | Anyone making a short AI video series | Harder |
+| [Agentic Video OS](https://github.com/AI-Captains-Academy/agentic-video-os) | Makes b-roll, explainer animations, and motion graphics, with sound timed to the beat. | Anyone who makes short videos for a brand or for clients | Medium |
 
 ### Community Picks
 

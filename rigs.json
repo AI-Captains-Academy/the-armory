@@ -177,6 +177,22 @@
       "license": "MIT"
     },
     {
+      "id": "agentic-video-os",
+      "name": "Agentic Video OS",
+      "repo": "https://github.com/AI-Captains-Academy/agentic-video-os",
+      "group": "ai-captains",
+      "made_by": null,
+      "upstream": null,
+      "job": "video",
+      "does": "Makes b-roll, explainer animations, and motion graphics, with sound timed to the beat.",
+      "for": "Anyone who makes short videos for a brand or for clients",
+      "audiences": ["owner", "agency", "builder"],
+      "setup": "medium",
+      "needs": ["Claude Code", "Node.js 22 or newer", "A full ffmpeg, with ffprobe; the first quick start step checks it", "If your company has more than 3 employees and is not a non-profit: a company license from Remotion, which setup installs", "Optional: a Venice API key, for AI images and video; DaVinci Resolve, for editable timelines"],
+      "quick_start": ["`npm run doctor`", "`npm run setup`", "`npm run example`", "Say: Make a 10-second clip that shows <your idea>"],
+      "license": "MIT"
+    },
+    {
       "id": "letters-of-marque",
       "name": "Letters Of Marque",
       "repo": "https://github.com/AI-Captains-Academy/letters-of-marque",
